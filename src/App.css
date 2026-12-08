@@ -1,0 +1,185 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #101014;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  width: 100%;
+  max-width: 1000px;
+  margin: auto;
+  padding: 30px 20px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-size: 38px;
+  letter-spacing: 5px;
+  margin-bottom: 8px;
+}
+
+header p {
+  color: #999;
+}
+
+.camera-container {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background: #222;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scaleX(-1);
+  pointer-events: none;
+}
+
+.camera-placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #aaa;
+}
+
+.camera-placeholder span {
+  font-size: 50px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.stat {
+  background: #202027;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.stat span {
+  display: block;
+  color: #999;
+  font-size: 11px;
+  margin-bottom: 10px;
+}
+
+.stat strong {
+  font-size: 18px;
+}
+
+button {
+  width: 100%;
+  padding: 17px;
+  border: none;
+  border-radius: 10px;
+  background: #a855f7;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+button.stop {
+  background: #dc3545;
+}
+
+.error {
+  color: #ff6666;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+@media (max-width: 500px) {
+  header h1 {
+    font-size: 27px;
+  }
+
+  .stat {
+    padding: 14px;
+  }
+
+  .stat strong {
+    font-size: 14px;
+  }
+}
+
+.meme-container {
+  margin-top: 20px;
+  padding: 20px;
+  background: #202027;
+  border-radius: 16px;
+  text-align: center;
+}
+
+.meme-container h2 {
+  font-size: 15px;
+  letter-spacing: 3px;
+  color: #a855f7;
+  margin-top: 0;
+}
+
+.meme-image {
+  width: 100%;
+  max-width: 450px;
+  max-height: 400px;
+  object-fit: contain;
+  border-radius: 12px;
+}
+
+.meme-container h3 {
+  font-size: 20px;
+}
+
+.match-score {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #30303a;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.match-score span {
+  color: #aaa;
+  font-size: 12px;
+}
+
+.match-score strong {
+  color: #a855f7;
+  font-size: 24px;
+}
+
+.no-match {
+  padding: 40px 10px;
+  color: #999;
+}
+
+.no-match span {
+  font-size: 45px;
+}
