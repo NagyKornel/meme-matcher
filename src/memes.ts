@@ -1,10 +1,4 @@
-export type PoseProfile = {
-  armsRaised: number;
-  handsTogether: number;
-  armsWide: number;
-  armsCrossed: number;
-  handsVisible: number;
-};
+import type { PoseProfile } from "./memes-types";
 
 export type Meme = {
   id: number;
@@ -16,62 +10,63 @@ export type Meme = {
 export const memes: Meme[] = [
   {
     id: 1,
-    name: "Ego monkey",
-    image: "/memes/thinker_monkey.png",
+    name: "Gangsta Goose",
+    image: "/memes/gangsta_goose.jpg",
     pose: {
-      armsRaised: 1,
-      handsTogether: 0,
-      armsWide: 0.3,
+      armsRaised: 0,
+      handsTogether: 0.15,
+      armsWide: 0,
       armsCrossed: 0,
-      handsVisible: 1,
+      handsVisible: 0.3,
     },
   },
   {
     id: 2,
-    name: "Rizz monkey",
-    image: "/memes/rizz_monkey.png",
+    name: "Surprised Guy",
+    image: "/memes/guy_surprised_meme.jpg",
     pose: {
-      armsRaised: 0.3,
-      handsTogether: 1,
-      armsWide: 0,
+      armsRaised: 1,
+      handsTogether: 0.15,
+      armsWide: 0.8,
       armsCrossed: 0,
       handsVisible: 1,
     },
   },
   {
     id: 3,
-    name: "Bum monkey",
-    image: "/memes/monkey_finger_to_mouth.png",
+    name: "Finger To Mouth Monkey",
+    image: "/memes/monkey_finger_to_mouth.jpg",
     pose: {
-      armsRaised: 0,
-      handsTogether: 0.3,
-      armsWide: 0,
-      armsCrossed: 1,
-      handsVisible: 0.7,
+      armsRaised: 0.5,
+      handsTogether: 0.1,
+      armsWide: 0.1,
+      armsCrossed: 0,
+      handsVisible: 0.5,
     },
   },
   {
     id: 4,
-    name: "Suprised Guy",
-    image: "/memes/guy_suprised_meme.png",
+    name: "Rizz Monkey",
+    image: "/memes/rizz_monkey.jpg",
     pose: {
-      armsRaised: 0.3,
-      handsTogether: 0,
-      armsWide: 1,
+      armsRaised: 0.5,
+      handsTogether: 0.1,
+      armsWide: 0.2,
       armsCrossed: 0,
-      handsVisible: 1,
+      handsVisible: 0.5,
     },
   },
   {
     id: 5,
-    name: "Gangsta Goose",
-    image: "/memes/gangsta_goose.png",
+    name: "Thinker Monkey",
+    image: "/memes/thinker_monkey.jpg",
     pose: {
-      armsRaised: 0.3,
-      handsTogether: 0,
-      armsWide: 1,
+      armsRaised: 0.5,
+      handsTogether: 0.1,
+      armsWide: 0.1,
       armsCrossed: 0,
-      handsVisible: 1,
+      handsVisible: 0.5,
     },
   },
 ];
+export type { PoseProfile };

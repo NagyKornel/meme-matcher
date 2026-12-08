@@ -18,24 +18,22 @@ export function extractPoseProfile(
   landmarks: Landmark[],
   handCount: number,
 ): PoseProfile | null {
+  const nose = landmarks[0];
   const leftShoulder = landmarks[11];
   const rightShoulder = landmarks[12];
-  const leftWrist = landmarks[15];
-  const rightWrist = landmarks[16];
   const leftElbow = landmarks[13];
   const rightElbow = landmarks[14];
-  const leftHip = landmarks[23];
-  const rightHip = landmarks[24];
+  const leftWrist = landmarks[15];
+  const rightWrist = landmarks[16];
 
   const required = [
+    nose,
     leftShoulder,
     rightShoulder,
-    leftWrist,
-    rightWrist,
     leftElbow,
     rightElbow,
-    leftHip,
-    rightHip,
+    leftWrist,
+    rightWrist,
   ];
 
   if (
@@ -69,14 +67,12 @@ export function extractPoseProfile(
 
   const armsCrossed = wristsCrossed ? 1 : 0;
 
-  const handsVisible = clamp(handCount / 2);
-
   return {
     armsRaised,
     handsTogether,
     armsWide,
     armsCrossed,
-    handsVisible,
+    handsVisible: clamp(handCount / 2),
   };
 }
 

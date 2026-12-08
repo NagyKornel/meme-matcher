@@ -9,11 +9,6 @@ import { extractPoseProfile, findBestMatch } from "./matcher";
 import type { Meme } from "./memes";
 
 const poseConnections = [
-  [11, 12],
-  [11, 13],
-  [13, 15],
-  [12, 14],
-  [14, 16],
   [11, 23],
   [12, 24],
   [23, 24],
@@ -121,8 +116,10 @@ function App() {
       const stream = await navigator.mediaDevices.getUserMedia({
         video: {
           facingMode: "user",
-          width: 640,
-          height: 480,
+          width: { ideal: 720 },
+          height: { ideal: 960 },
+          aspectRatio: { ideal: 3 / 4 },
+          frameRate: { ideal: 30, max: 30 },
         },
         audio: false,
       });
